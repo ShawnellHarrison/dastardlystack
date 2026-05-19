@@ -1,0 +1,15 @@
+# Dastardly - Gamified Productivity Dashboard
+# Developed by Shawnell Harrison
+# Nuclear Cat App Co.
+# https://nuclearcatapp.com
+
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://dastardly.app/sitemap.xml
+
+# Credits
+# Developer: Shawnell Harrison
+# Company: Nuclear Cat App Co.
+# See humans.txt for full credits

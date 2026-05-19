@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Dastardly - Gamified Productivity Dashboard -->
+<!-- Developed by Shawnell Harrison | Nuclear Cat App Co. -->
+<browserconfig>
+  <msapplication>
+    <tile>
+      <square70x70logo src="/vite.svg"/>
+      <square150x150logo src="/vite.svg"/>
+      <square310x310logo src="/vite.svg"/>
+      <wide310x150logo src="/vite.svg"/>
+      <TileColor>#8b5cf6</TileColor>
+    </tile>
+    <notification>
+      <frequency>30</frequency>
+      <cycle>1</cycle>
+    </notification>
+    <badge>
+      <polling-uri src="https://dastardly.app/api/badge" />
+      <frequency>30</frequency>
+    </badge>
+  </msapplication>
+</browserconfig>

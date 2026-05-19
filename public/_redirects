@@ -1,0 +1,39 @@
+# Dastardly - Productivity Dashboard Redirects
+# Developed by Shawnell Harrison | Nuclear Cat App Co.
+
+# SPA fallback
+/*    /index.html   200
+
+# Force HTTPS
+http://dastardly.app/*  https://dastardly.app/:splat  301!
+
+# SEO-friendly aliases
+/productivity           /       301
+/task-manager           /       301
+/todo-list              /       301
+/project-planner        /       301
+/gamified-tasks         /       301
+/quest-tracker          /       301
+
+# Developer attribution pages
+/developer              https://nuclearcatapp.com    302
+/credits                /humans.txt                   302
+/about-developer        https://nuclearcatapp.com    302
+
+# Legacy URL support
+/app                    /       301
+/dashboard              /       301
+/home                   /       301
+
+# Security
+/.env                   /       404
+/.git/*                 /       404
+/node_modules/*         /       404
+
+# Headers for better SEO
+/*
+  X-Frame-Options: DENY
+  X-Content-Type-Options: nosniff
+  X-XSS-Protection: 1; mode=block
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), microphone=(), camera=()

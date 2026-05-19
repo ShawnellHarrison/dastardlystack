@@ -1,0 +1,45 @@
+{
+  "name": "Dastardly - Gamified Productivity Dashboard",
+  "short_name": "Dastardly",
+  "description": "Transform your daily tasks into epic quests. Developed by Shawnell Harrison.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#8b5cf6",
+  "theme_color": "#8b5cf6",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": [
+    "productivity",
+    "utilities",
+    "lifestyle"
+  ],
+  "lang": "en-US",
+  "dir": "ltr",
+  "scope": "/",
+  "iarc_rating_id": "e84b072d-71b3-4d3e-86ae-31a8ce4e53b7",
+  "prefer_related_applications": false,
+  "screenshots": [],
+  "shortcuts": [
+    {
+      "name": "Add Quest",
+      "short_name": "New Quest",
+      "description": "Create a new quest",
+      "url": "/?action=new-quest",
+      "icons": []
+    }
+  ],
+  "developer": {
+    "name": "Shawnell Harrison",
+    "url": "https://nuclearcatapp.com"
+  },
+  "publisher": "Nuclear Cat App Co.",
+  "related_applications": [],
+  "prefer_related_applications": false
+}

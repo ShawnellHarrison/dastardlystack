@@ -1,0 +1,21 @@
+Contact: mailto:security@nuclearcatapp.com
+Contact: https://nuclearcatapp.com/security
+Expires: 2027-12-31T23:59:59.000Z
+Encryption: https://nuclearcatapp.com/pgp-key.txt
+Preferred-Languages: en
+Canonical: https://dastardly.app/.well-known/security.txt
+
+# Security Contact Information
+# Dastardly - Gamified Productivity Dashboard
+# Developed by Shawnell Harrison
+# Nuclear Cat App Co.
+
+Policy: https://nuclearcatapp.com/security-policy
+Acknowledgments: https://nuclearcatapp.com/security-acknowledgments
+Hiring: https://nuclearcatapp.com/careers
+
+# Developer Information
+# Name: Shawnell Harrison
+# Company: Nuclear Cat App Co.
+# Email: contact@nuclearcatapp.com
+# Website: https://nuclearcatapp.com

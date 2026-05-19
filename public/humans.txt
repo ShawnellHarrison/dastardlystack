@@ -1,0 +1,81 @@
+/* TEAM */
+
+Developer: Shawnell Harrison
+Site: https://nuclearcatapp.com
+Email: contact@nuclearcatapp.com
+Location: United States
+
+Company: Nuclear Cat App Co.
+
+/* THANKS */
+
+To all the users who trust Dastardly to level up their productivity.
+
+/* SITE */
+
+Last update: 2026/02/08
+Standards: HTML5, CSS3, JavaScript ES6+
+Components: React, TypeScript, Tailwind CSS
+Backend: Supabase
+IDE: Visual Studio Code
+Language: TypeScript / JavaScript
+
+/* PROJECT */
+
+Name: Dastardly
+Description: Gamified Productivity Dashboard
+Version: 1.0.0
+Features: Quest System, Project Planning, Shopping Lists, Writing Tools, Food Tracker
+AI: Google Gemini Integration
+Payments: Stripe
+License: Proprietary
+
+/* DEVELOPER INFO */
+
+Developer: Shawnell Harrison
+Role: Full Stack Developer, Designer, Architect
+Company: Nuclear Cat App Co.
+Specialization: Web Development, React, TypeScript, Full Stack Development
+Focus: Productivity Apps, Gamification, User Experience
+
+/* COPYRIGHT */
+
+Copyright (c) 2024-2026 Nuclear Cat App Co.
+Developed by Shawnell Harrison
+All Rights Reserved
+
+/* TECHNOLOGIES */
+
+Frontend Framework: React 18
+Language: TypeScript 5
+Build Tool: Vite
+Styling: Tailwind CSS
+State Management: React Hooks
+Routing: React Router
+Database: Supabase (PostgreSQL)
+Authentication: Supabase Auth
+Storage: Supabase Storage
+Edge Functions: Supabase Edge Functions (Deno)
+AI: Google Gemini
+Payment Processing: Stripe
+Icons: Lucide React
+Animations: CSS3, Tailwind Animations
+Hosting: Modern Web Platform
+
+/* DESIGN */
+
+Style: Glassmorphic UI with vibrant gradients
+Theme: Purple, Blue, Pink color scheme
+Typography: System fonts with Orbitron for logo
+Layout: Responsive, Mobile-first
+UX: Gamification, Interactive animations
+Character: Anime-style mascot integration
+
+/* CONTACT */
+
+Website: https://dastardly.app
+Email: contact@nuclearcatapp.com
+Support: support@nuclearcatapp.com
+Company: Nuclear Cat App Co.
+
+Developed with passion by Shawnell Harrison
